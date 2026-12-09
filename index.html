@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Raul Morales · Cloud Engineer & SRE</title>
+  <meta name="description" content="Raul Felipe Morales Riaño — Cloud Engineer & SRE on AWS and GCP. Terraform, ECS/Fargate, GitLab CI/CD, observability, FinOps.">
+  <meta property="og:title" content="Raul Morales · Cloud Engineer & SRE">
+  <meta property="og:description" content="Cloud infrastructure, reliability and FinOps on AWS & GCP.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230f172a'/><text x='16' y='21.5' font-family='monospace' font-size='14' font-weight='700' fill='%2322d3ee' text-anchor='middle'>RM</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      var t = localStorage.getItem('theme');
+      if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="wrap topbar__inner">
+      <a href="#top" class="brand" aria-label="Back to top"><span class="brand__prompt">~/</span>rm</a>
+      <nav class="nav" aria-label="Sections">
+        <button class="nav__toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+        <ul id="nav-links" class="nav__links">
+          <li><a href="#impact">Impact</a></li>
+          <li><a href="#cases">Case studies</a></li>
+          <li><a href="#timeline">Timeline</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle light and dark theme" title="Toggle theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero wrap">
+      <p class="hero__loc mono">📍 Bogotá, Colombia · open to remote</p>
+      <h1 class="hero__name">Raul Felipe<br><span class="grad">Morales Riaño</span></h1>
+      <p class="hero__roles mono">
+        <span>Cloud Engineer</span><span class="sep">/</span><span>Site Reliability Engineer</span><span class="sep">/</span><span>FinOps &amp; Platform</span>
+      </p>
+      <p class="hero__intro">
+        4+ years designing, deploying and operating cloud-native infrastructure on <strong>AWS</strong> and <strong>GCP</strong> in fintech.
+        I own platform reliability across <strong>30+ environments</strong> and <strong>15+ cloud accounts</strong> — Terraform, ECS/Fargate,
+        GitLab CI/CD and CloudWatch — and I care just as much about the bill and the security posture as about uptime.
+      </p>
+      <div class="legend" aria-label="Legend">
+        <span class="tag tag--platform">Platform</span> infrastructure &amp; delivery
+        <span class="tag tag--reliability">Reliability</span> observability &amp; incidents
+        <span class="tag tag--finops">FinOps</span> cost engineering
+        <span class="tag tag--security">Security</span> compliance &amp; IAM
+        <span class="tag tag--data">Data</span> pipelines
+      </div>
+      <div class="cta">
+        <a class="btn btn--primary" href="#cases">See the case studies →</a>
+        <a class="btn" href="https://www.linkedin.com/in/rafmoralesri" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/RaulMorales3" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="mailto:rafmoralesri@outlook.com">Email</a>
+      </div>
+      <pre class="terminal mono" aria-hidden="true"><span class="t-dim">$</span> terraform plan -out=career.tfplan
+<span class="t-ok">+</span> aws_ecs_cluster.production       <span class="t-dim"># 30+ environments</span>
+<span class="t-ok">+</span> gitlab_pipeline.iac_and_apps      <span class="t-dim"># 5+ squads</span>
+<span class="t-warn">~</span> aws_bill.annual                   <span class="t-dim"># -10% projected for 2027</span>
+<span class="t-dim">Plan:</span> reliable, secure, cost-aware.</pre>
+    </section>
+
+    <!-- IMPACT -->
+    <section id="impact" class="section wrap">
+      <h2 class="section__title"><span class="mono num">01</span> Impact in numbers</h2>
+      <div class="stats">
+        <a class="stat" href="#case-finops"><span class="stat__label tag tag--finops">FinOps</span><span class="stat__value" data-count="13.6" data-prefix="$" data-suffix="K">$13.6K</span><span class="stat__caption">AWS savings delivered in 2026 across 15+ accounts</span></a>
+        <a class="stat" href="#case-finops"><span class="stat__label tag tag--finops">Run rate</span><span class="stat__value" data-count="10" data-prefix="~" data-suffix="%">~10%</span><span class="stat__caption">projected cut to a ~$350K annual AWS bill in 2027</span></a>
+        <a class="stat" href="#case-copyrds"><span class="stat__label tag tag--data">Efficiency</span><span class="stat__value" data-count="53" data-suffix="%">53%</span><span class="stat__caption">less compute time for multi-cloud RDS replication</span></a>
+        <a class="stat" href="#case-sentry"><span class="stat__label tag tag--reliability">Observability</span><span class="stat__value" data-count="61" data-suffix="%">61%</span><span class="stat__caption">lower error-tracking cost by fixing noise at the source</span></a>
+        <a class="stat" href="#case-platform"><span class="stat__label tag tag--platform">Scale</span><span class="stat__value" data-count="30" data-suffix="+">30+</span><span class="stat__caption">environments on AWS &amp; GCP under my team's SLAs</span></a>
+        <a class="stat" href="#case-security"><span class="stat__label tag tag--security">Security</span><span class="stat__value" data-count="79">79</span><span class="stat__caption">environments in scope for the secrets-to-SSM migration</span></a>
+        <a class="stat" href="#case-incidents"><span class="stat__label tag tag--reliability">Reliability</span><span class="stat__value" data-count="20" data-suffix="+">20+</span><span class="stat__caption">production root-cause investigations led</span></a>
+        <a class="stat" href="#case-aiops"><span class="stat__label tag tag--platform">AI Ops</span><span class="stat__value" data-count="201">201</span><span class="stat__caption">pages of ops knowledge base audited &amp; reorganized</span></a>
+      </div>
+    </section>
+
+    <!-- CASE STUDIES -->
+    <section id="cases" class="section wrap">
+      <h2 class="section__title"><span class="mono num">02</span> Case studies</h2>
+      <p class="section__intro">Selected work, told as context → what I did → result. Click a card to expand, or pick a skill in the <a href="#skills">Skills</a> section to filter.</p>
+      <div class="toolbar">
+        <p class="filter-status" id="filter-status" hidden>Showing case studies that use <strong id="filter-name"></strong> <button class="link-btn" id="clear-filter">Clear filter</button></p>
+        <div class="toolbar__actions">
+          <button class="btn btn--sm" id="expand-all">Expand all</button>
+          <button class="btn btn--sm" id="collapse-all">Collapse all</button>
+        </div>
+      </div>
+
+      <div class="cases">
+        <article class="case" id="case-finops" data-skills="FinOps,AWS,Terraform,Aurora,Cost Explorer,ECS/Fargate,EventBridge">
+          <button class="case__head" aria-expanded="false">
+            <span class="tag tag--finops">FinOps</span>
+            <span class="case__meta mono">Cloud Engineer &amp; Assistant Manager · 2025 – present</span>
+            <span class="case__title">Cutting a ~$350K AWS bill across 15+ accounts</span>
+            <span class="case__metrics">$13.6K saved in 2026 · ~$3.4K/month run rate · ~$40K/year projected</span>
+          </button>
+          <div class="case__body">
+            <h4>Context</h4>
+            <p>A fintech platform spread across 15+ AWS accounts and dozens of environments had accumulated idle networking, duplicated load balancers and always-on workers that no one owned from a cost perspective.</p>
+            <h4>What I did</h4>
+            <ul>
+              <li>Consolidated Application Load Balancers and cleaned up unused Transit Gateway attachments and VPNs.</li>
+              <li>Moved always-on workers to event-driven execution so they only run when there is work.</li>
+              <li>Introduced log retention policies across accounts and moved hot databases to Aurora I/O-Optimized.</li>
+            </ul>
+            <h4>Result</h4>
+            <ul>
+              <li><strong>$13.6K saved in 2026</strong>, reaching a <strong>~$3.4K/month</strong> savings run rate.</li>
+              <li>Projected <strong>~$40K/year (~10%)</strong> reduction of the annual AWS bill in 2027.</li>
+            </ul>
+            <p class="stack mono">AWS · ALB · Transit Gateway · Aurora · EventBridge · CloudWatch Logs · Cost Explorer · Terraform</p>
+          </div>
+        </article>
+
+        <article class="case" id="case-copyrds" data-skills="Python,Docker,ECS/Fargate,BigQuery,GCS,S3,Polars,SSM,AWS,GCP">
+          <button class="case__head" aria-expanded="false">
+            <span class="tag tag--data">Data</span>
+            <span class="case__meta mono">copy-rds · 2025 – present</span>
+            <span class="case__title">Multi-cloud RDS replication, twice as fast at half the cost</span>
+            <span class="case__metrics">−53% compute time · −51–64% peak memory · −47% Fargate cost per run</span>
+          </button>
+          <div class="case__body">
+            <h4>Context</h4>
+            <p>A production service replicates AWS RDS (PostgreSQL) to BigQuery, S3 and GCS, running 8 daily and statement-cycle jobs for a credit-card issuer. Jobs were slow, memory-hungry and a single failing table could abort a whole run.</p>
+            <h4>What I did</h4>
+            <ul>
+              <li>Rebuilt the extraction and load path on Polars, PyArrow and connectorx, using 5–7 vCPUs in parallel instead of ~1.</li>
+              <li>Added per-table fault isolation so one failing table never aborts a run.</li>
+              <li>Packaged it in Docker on Fargate with configuration in Pydantic and secrets in AWS SSM.</li>
+            </ul>
+            <h4>Result <span class="mono dim">(first → latest production runs, Jun → Dec 2026)</span></h4>
+            <ul>
+              <li><strong>53% less compute time</strong> (102 → 48 task-hours/month): main daily sync 76 → 31 min, charges 44 → 12 min, statement charges 45 → 9 min.</li>
+              <li><strong>51–64% lower peak memory</strong> per job (e.g. 79 → 28 GB).</li>
+              <li><strong>47% lower Fargate cost</strong> per run.</li>
+            </ul>
+            <div class="bars" aria-label="Job duration before and after, in minutes">
+              <div class="bar"><span class="bar__name">Main daily sync</span><span class="bar__track"><span class="bar__before" style="--w:100%"></span><span class="bar__after" style="--w:40.8%"></span></span><span class="bar__val mono">76 → 31 min</span></div>
+              <div class="bar"><span class="bar__name">Charges</span><span class="bar__track"><span class="bar__before" style="--w:57.9%"></span><span class="bar__after" style="--w:15.8%"></span></span><span class="bar__val mono">44 → 12 min</span></div>
+              <div class="bar"><span class="bar__name">Statement charges</span><span class="bar__track"><span class="bar__before" style="--w:59.2%"></span><span class="bar__after" style="--w:11.8%"></span></span><span class="bar__val mono">45 → 9 min</span></div>
+              <p class="bars__legend mono"><span class="sw sw--before"></span>before <span class="sw sw--after"></span>after</p>
+            </div>
+            <p class="stack mono">Python 3.12 · Docker · AWS SSM · Polars · PyArrow · connectorx · BigQuery API · boto3 · GCS · Pydantic</p>
+          </div>
+        </article>
+
+        <article class="case" id="case-sentry" data-skills="Observability,Sentry,FinOps,Incident response">
+          <button class="case__head" aria-expanded="false">
+            <span class="tag tag--reliability">Reliability</span>
+            <span class="case__meta mono">Cloud Engineer &amp; Assistant Manager · 2025 – present</span>
+            <span class="case__title">Less noise, cheaper observability</span>
+            <span class="case__metrics">−79% accepted errors · −61% cost (~$235/month)</span>
+          </button>
+          <div class="case__body">
+            <h4>Context</h4>
+            <p>Error tracking was flooded with repetitive and low-value events, which raised cost and buried the signals that actually mattered during incidents.</p>
+            <h4>What I did</h4>
+            <ul>
+              <li>Classified the top error sources and added noise filtering for known, non-actionable events.</li>
+              <li>Pushed fixes at the source with the owning squads instead of only muting alerts.</li>
+            </ul>
+            <h4>Result</h4>
+            <ul>
+              <li><strong>79% fewer accepted errors</strong> and a cleaner signal for on-call.</li>
+              <li><strong>61% lower observability cost</strong> (~$235/month).</li>
+            </ul>
+            <p class="stack mono">Sentry · CloudWatch · structured logging</p>
+          </div>
+        </article>
+
+        <article class="case" id="case-security" data-skills="Security,IAM,SSM,ISO 27002,AWS,Terraform">
+          <button class="case__head" aria-expanded="false">
+            <span class="tag tag--security">Security</span>
+            <span class="case__meta mono">Cloud Engineer &amp; Assistant Manager · 2025 – present</span>
+            <span class="case__title">ISO 27002 security posture: IAM audit &amp; secrets migration</span>
+            <span class="case__metrics">15 accounts audited · 16 findings (3 critical) · 37 / 79 envs migrated to SSM</span>
+          </button>
+          <div class="case__body">
+            <h4>Context</h4>
+            <p>Keeping an ISO 27002 certification meant proving least-privilege access and controlled secrets across many accounts and environments that had grown organically.</p>
+            <h4>What I did</h4>
+            <ul>
+              <li>Led a 15-account IAM audit and turned the findings into a prioritized remediation roadmap.</li>
+              <li>Drove the migration of application secrets into AWS SSM Parameter Store across 79 environments.</li>
+            </ul>
+            <h4>Result</h4>
+            <ul>
+              <li><strong>16 findings identified, 3 critical</strong>, each with an owner and remediation plan.</li>
+              <li><strong>37 of 79 environments</strong> migrated to SSM to date, with the rest on the roadmap.</li>
+            </ul>
+            <p class="stack mono">AWS IAM · SSM Parameter Store · CloudTrail · Terraform · ISO 27002</p>
+          </div>
+        </article>
+
+        <article class="case" id="case-incidents" data-skills="Incident response,Observability,CloudWatch,ECS/Fargate,Aurora,AWS">
+          <button class="case__head" aria-expanded="false">
+            <span class="tag tag--reliability">Reliability</span>
+            <span class="case__meta mono">Cloud Engineer &amp; Assistant Manager · 2025 – present</span>
+            <span class="case__title">Incident response, post-mortems &amp; a real multi-AZ test</span>
+            <span class="case__metrics">20+ root-cause investigations · 2026 BCP multi-AZ test</span>
+          </button>
+          <div class="case__body">
+            <h4>Context</h4>
+            <p>Payments platforms can't afford mystery outages. Latency spikes, CPU saturation, database lock contention and duplicate payments all needed a clear root cause and a fix that stuck.</p>
+            <h4>What I did</h4>
+            <ul>
+              <li>Coordinated incident response and blameless post-mortems; led 20+ production root-cause investigations.</li>
+              <li>Ran the 2026 Business Continuity Plan multi-AZ failover test end to end.</li>
+            </ul>
+            <h4>Result</h4>
+            <ul>
+              <li>Root causes documented and fixed across latency, CPU saturation, DB lock contention and duplicate-payment incidents.</li>
+              <li>The BCP test <strong>exposed a real failover gap</strong> — ECS relaunching tasks into the failing AZ and a missed RPO — turning an assumption into a tracked fix.</li>
+            </ul>
+            <p class="stack mono">CloudWatch · ECS/Fargate · Aurora RDS · runbooks · post-mortems</p>
+          </div>
+        </article>
+
+        <article class="case" id="case-platform" data-skills="Terraform,GitLab CI/CD,ECS/Fargate,AWS,GCP,Cloud Run,CloudWatch,Docker">
+          <button class="case__head" aria-expanded="false">
+            <span class="tag tag--platform">Platform</span>
+            <span class="case__meta mono">Cloud Engineer I / II / III · 2023 – 2025</span>
+            <span class="case__title">Standardized infrastructure with reusable Terraform modules</span>
+            <span class="case__metrics">AWS + GCP modules · GitLab runners on Fargate &amp; EC2 · 5+ squads supported</span>
+          </button>
+          <div class="case__body">
+            <h4>Context</h4>
+            <p>Every team was provisioning infrastructure slightly differently, which made environments hard to reason about and deployments fragile.</p>
+            <h4>What I did</h4>
+            <ul>
+              <li>Authored reusable Terraform modules for ECS/Fargate clusters, Aurora RDS, VPCs, NAT gateways, ALBs, CloudFront and GCP Cloud Run.</li>
+              <li>Designed GitLab CI/CD pipelines for apps and infrastructure, with auto-scaling GitLab Runners on Fargate and EC2.</li>
+              <li>Built CloudWatch dashboards, metric filters and multi-condition alarms; refactored the team's internal provisioning CLI.</li>
+            </ul>
+            <h4>Result</h4>
+            <ul>
+              <li>Consistent infrastructure delivery across all environments.</li>
+              <li><strong>Lower mean time to detect</strong> production issues and fewer rollbacks across 5+ squads.</li>
+            </ul>
+            <p class="stack mono">Terraform · GitLab CI/CD · ECS/Fargate · EC2 · Aurora · CloudFront · Cloud Run · CloudWatch</p>
+          </div>
+        </article>
+
+        <article class="case" id="case-aiops" data-skills="Claude Code,AI Ops,Python,Documentation">
+          <button class="case__head" aria-expanded="false">
+            <span class="tag tag--platform">Platform</span>
+            <span class="case__meta mono">Cloud Engineer &amp; Assistant Manager · 2025 – present</span>
+            <span class="case__title">AI-assisted operations with Claude Code</span>
+            <span class="case__metrics">Custom skills · 201-page knowledge base reorganized</span>
+          </button>
+          <div class="case__body">
+            <h4>Context</h4>
+            <p>Operational knowledge lived in commits, tickets and people's heads, and the documentation that existed was hard to navigate.</p>
+            <h4>What I did</h4>
+            <ul>
+              <li>Led the team's adoption of Claude Code for operations work.</li>
+              <li>Authored skills that turn commits and Jira tickets into standardized Confluence playbooks, link service-desk tickets to docs, and query production API logs safely.</li>
+            </ul>
+            <h4>Result</h4>
+            <ul>
+              <li><strong>201-page operations knowledge base</strong> audited and reorganized.</li>
+              <li>Repeatable, documented runbooks generated from the work itself.</li>
+            </ul>
+            <p class="stack mono">Claude Code · skills · plugins · MCP servers · Jira · Confluence</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- TIMELINE -->
+    <section id="timeline" class="section wrap">
+      <h2 class="section__title"><span class="mono num">03</span> Project timeline</h2>
+      <div class="chips" role="group" aria-label="Filter timeline">
+        <button class="chip is-active" data-side="all">All</button>
+        <button class="chip" data-side="platform">Platform</button>
+        <button class="chip" data-side="reliability">Reliability</button>
+        <button class="chip" data-side="finops">FinOps</button>
+        <button class="chip" data-side="security">Security</button>
+        <button class="chip" data-side="data">Data</button>
+      </div>
+      <ol class="tl">
+        <li class="tl__year">2026</li>
+        <li class="tl__item" data-side="finops"><span class="tag tag--finops">FinOps</span><h3>AWS cost program</h3><p>ALB consolidation, Transit Gateway/VPN cleanup, event-driven workers, log retention, Aurora I/O-Optimized. $13.6K saved.</p><p class="mono stack">AWS · Aurora · EventBridge · Cost Explorer</p></li>
+        <li class="tl__item" data-side="data"><span class="tag tag--data">Data</span><h3>copy-rds optimization</h3><p>53% less compute, 51–64% lower peak memory and 47% lower cost per run for RDS → BigQuery/S3/GCS replication.</p><p class="mono stack">Python · Polars · PyArrow · Fargate</p></li>
+        <li class="tl__item" data-side="security"><span class="tag tag--security">Security</span><h3>15-account IAM audit &amp; SSM migration</h3><p>16 findings (3 critical) with a remediation roadmap; secrets moved to SSM across 37 of 79 environments.</p><p class="mono stack">IAM · SSM · ISO 27002</p></li>
+        <li class="tl__item" data-side="reliability"><span class="tag tag--reliability">Reliability</span><h3>BCP multi-AZ failover test</h3><p>Exposed ECS relaunching into the failing AZ and a missed RPO — now tracked and fixed.</p><p class="mono stack">ECS · Aurora · CloudWatch</p></li>
+        <li class="tl__item" data-side="reliability"><span class="tag tag--reliability">Reliability</span><h3>Observability noise reduction</h3><p>79% fewer accepted errors and 61% lower error-tracking cost.</p><p class="mono stack">Sentry · CloudWatch</p></li>
+        <li class="tl__item" data-side="platform"><span class="tag tag--platform">Platform</span><h3>AI-assisted operations</h3><p>Claude Code skills for playbooks, ticket-to-doc linking and safe log queries; 201-page KB reorganized.</p><p class="mono stack">Claude Code · Confluence · Jira</p></li>
+        <li class="tl__year">2025</li>
+        <li class="tl__item" data-side="data"><span class="tag tag--data">Data</span><h3>copy-rds launched</h3><p>Production multi-cloud replication service for a credit-card issuer, 8 daily and statement-cycle jobs.</p><p class="mono stack">Python · Docker · BigQuery · GCS · S3</p></li>
+        <li class="tl__item" data-side="platform"><span class="tag tag--platform">Platform</span><h3>Took over cloud &amp; IT team leadership</h3><p>Owning platform SLAs for 30+ environments across AWS and GCP; mentoring junior engineers.</p><p class="mono stack">AWS · GCP · Terraform</p></li>
+        <li class="tl__year">2023 – 2024</li>
+        <li class="tl__item" data-side="platform"><span class="tag tag--platform">Platform</span><h3>Terraform module library</h3><p>Reusable modules for ECS/Fargate, Aurora, VPC, NAT, ALB, CloudFront and Cloud Run.</p><p class="mono stack">Terraform · AWS · GCP</p></li>
+        <li class="tl__item" data-side="platform"><span class="tag tag--platform">Platform</span><h3>GitLab CI/CD &amp; auto-scaling runners</h3><p>Pipelines for apps and infrastructure, runners on Fargate and EC2.</p><p class="mono stack">GitLab CI/CD · ECS · EC2</p></li>
+        <li class="tl__item" data-side="reliability"><span class="tag tag--reliability">Reliability</span><h3>CloudWatch alarms &amp; dashboards</h3><p>Metric filters and multi-condition alarms that reduced MTTD across teams.</p><p class="mono stack">CloudWatch</p></li>
+        <li class="tl__year">2022 – 2023</li>
+        <li class="tl__item" data-side="data"><span class="tag tag--data">Data</span><h3>Serverless &amp; Spark data pipelines</h3><p>Lambda + EventBridge workflows, PySpark ETL on EMR, FastAPI integration APIs, GCP data services with Terraform.</p><p class="mono stack">Lambda · EventBridge · EMR · PySpark · FastAPI · BigQuery</p></li>
+      </ol>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section wrap">
+      <h2 class="section__title"><span class="mono num">04</span> Experience</h2>
+      <ol class="xp">
+        <li class="xp__item">
+          <div class="xp__head"><h3>Cloud Engineer &amp; Assistant Manager</h3><span class="mono dim">Aug 2025 – Present</span></div>
+          <p class="xp__org">MO Technologies · Bogotá, Colombia</p>
+          <ul>
+            <li>Lead cloud infrastructure and IT teams managing 30+ environments across AWS and GCP, owning platform SLAs for production workloads.</li>
+            <li>Drove FinOps across 15+ AWS accounts: $13.6K saved in 2026, ~$40K/year projected for 2027. <a class="case-link" href="#case-finops">Case</a></li>
+            <li>Cut observability costs 61% by reducing accepted errors 79%. <a class="case-link" href="#case-sentry">Case</a></li>
+            <li>Govern cloud security under ISO 27002: 15-account IAM audit and secrets-to-SSM migration across 79 environments. <a class="case-link" href="#case-security">Case</a></li>
+            <li>Coordinate incident response; led 20+ root-cause investigations and the 2026 BCP multi-AZ test. <a class="case-link" href="#case-incidents">Case</a></li>
+            <li>Led AI-assisted operations adoption with Claude Code. <a class="case-link" href="#case-aiops">Case</a></li>
+            <li>Mentor junior engineers on IaC, CI/CD pipeline design and production observability.</li>
+          </ul>
+        </li>
+        <li class="xp__item">
+          <div class="xp__head"><h3>Cloud Engineer I / II / III</h3><span class="mono dim">Aug 2023 – Aug 2025</span></div>
+          <p class="xp__org">MO Technologies · Bogotá, Colombia</p>
+          <ul>
+            <li>Authored reusable Terraform modules for ECS/Fargate, Aurora RDS, VPCs, NAT, ALBs, CloudFront and GCP Cloud Run. <a class="case-link" href="#case-platform">Case</a></li>
+            <li>Designed and operated GitLab CI/CD pipelines, including GitLab Runners on Fargate and EC2 with auto-scaling.</li>
+            <li>Built CloudWatch dashboards, metric filters and multi-condition alarms; reduced MTTD across teams.</li>
+            <li>Led root-cause analysis of critical deployment and pipeline failures across 5+ squads, reducing rollbacks.</li>
+            <li>Refactored the internal CLI used to automate provisioning, environment management and routine ops.</li>
+          </ul>
+        </li>
+        <li class="xp__item">
+          <div class="xp__head"><h3>Data Engineer</h3><span class="mono dim">Jan 2022 – Jul 2023</span></div>
+          <p class="xp__org">MO Technologies · Bogotá, Colombia</p>
+          <ul>
+            <li>Deployed GCP data services (Cloud Functions, Cloud Scheduler, Data Transfers, BigQuery) with Terraform.</li>
+            <li>Automated event-driven data workflows with AWS Lambda and EventBridge.</li>
+            <li>Built REST APIs on FastAPI for internal data integration, deployed on AWS.</li>
+            <li>Developed PySpark ETL pipelines on AWS EMR, including cluster configuration, job submission and monitoring.</li>
+          </ul>
+        </li>
+      </ol>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section wrap">
+      <h2 class="section__title"><span class="mono num">05</span> Skills</h2>
+      <p class="section__intro">Highlighted skills are clickable — they filter the <a href="#cases">case studies</a>.</p>
+      <div class="skills">
+        <div class="skills__group">
+          <h3>Cloud — AWS</h3>
+          <ul class="pills">
+            <li><button class="pill" data-skill="ECS/Fargate">ECS/Fargate</button></li><li>EC2</li><li>Lambda</li>
+            <li><button class="pill" data-skill="Aurora">RDS Aurora</button></li><li>DynamoDB</li>
+            <li><button class="pill" data-skill="S3">S3</button></li>
+            <li><button class="pill" data-skill="CloudWatch">CloudWatch</button></li><li>CloudFront</li>
+            <li><button class="pill" data-skill="IAM">IAM</button></li>
+            <li><button class="pill" data-skill="SSM">SSM</button></li>
+            <li><button class="pill" data-skill="EventBridge">EventBridge</button></li>
+          </ul>
+        </div>
+        <div class="skills__group">
+          <h3>Cloud — GCP</h3>
+          <ul class="pills">
+            <li><button class="pill" data-skill="Cloud Run">Cloud Run</button></li><li>Cloud Functions</li><li>Cloud Scheduler</li>
+            <li><button class="pill" data-skill="BigQuery">BigQuery</button></li>
+            <li><button class="pill" data-skill="GCS">GCS</button></li><li>IAM</li>
+          </ul>
+        </div>
+        <div class="skills__group">
+          <h3>Infrastructure as Code &amp; delivery</h3>
+          <ul class="pills">
+            <li><button class="pill" data-skill="Terraform">Terraform</button></li>
+            <li><button class="pill" data-skill="Docker">Docker</button></li>
+            <li><button class="pill" data-skill="GitLab CI/CD">GitLab CI/CD</button></li><li>Bash scripting</li>
+          </ul>
+        </div>
+        <div class="skills__group">
+          <h3>Observability &amp; reliability</h3>
+          <ul class="pills">
+            <li><button class="pill" data-skill="Observability">CloudWatch logs, metrics &amp; alarms</button></li><li>Grafana</li>
+            <li><button class="pill" data-skill="Sentry">Sentry</button></li><li>Structured logging</li>
+            <li><button class="pill" data-skill="Incident response">Incident response</button></li><li>Runbooks</li>
+          </ul>
+        </div>
+        <div class="skills__group">
+          <h3>Security &amp; compliance</h3>
+          <ul class="pills">
+            <li><button class="pill" data-skill="Security">IAM least-privilege</button></li>
+            <li><button class="pill" data-skill="SSM">Secrets management</button></li>
+            <li><button class="pill" data-skill="ISO 27002">ISO 27002</button></li><li>Audit logging</li>
+          </ul>
+        </div>
+        <div class="skills__group">
+          <h3>FinOps &amp; AI Ops</h3>
+          <ul class="pills">
+            <li><button class="pill" data-skill="FinOps">FinOps</button></li><li>Savings Plans</li>
+            <li><button class="pill" data-skill="Cost Explorer">Cost Explorer</button></li><li>Rightsizing</li>
+            <li><button class="pill" data-skill="Claude Code">Claude Code (skills, plugins, MCP)</button></li>
+          </ul>
+        </div>
+        <div class="skills__group">
+          <h3>Programming</h3>
+          <ul class="pills">
+            <li><button class="pill" data-skill="Python">Python</button></li><li>SQL</li><li>Bash</li><li>FastAPI</li><li>PySpark</li>
+            <li><button class="pill" data-skill="Polars">Polars</button></li><li>Git</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section wrap">
+      <h2 class="section__title"><span class="mono num">06</span> Projects</h2>
+      <div class="projects">
+        <article class="project">
+          <span class="status mono">● In production</span>
+          <h3>copy-rds — Multi-Cloud Data Replication</h3>
+          <p>Replicates AWS RDS (PostgreSQL) to BigQuery, S3 and GCS with per-table fault isolation and parallel extraction. Internal to MO Technologies.</p>
+          <p class="stack mono">Python · Polars · PyArrow · connectorx · Docker · Fargate</p>
+          <a class="case-link" href="#case-copyrds">Read the case study →</a>
+        </article>
+        <article class="project">
+          <span class="status mono">● Open source</span>
+          <h3>kafkaExample</h3>
+          <p>A hands-on example of producing and consuming events with Apache Kafka.</p>
+          <a class="case-link" href="https://github.com/RaulMorales3/kafkaExample" target="_blank" rel="noopener">Repository →</a>
+        </article>
+        <article class="project">
+          <span class="status mono">● Open source</span>
+          <h3>scrapper_threading</h3>
+          <p>A multi-threaded web scraper exploring concurrency in Python.</p>
+          <a class="case-link" href="https://github.com/RaulMorales3/scrapper_threading" target="_blank" rel="noopener">Repository →</a>
+        </article>
+        <article class="project">
+          <span class="status mono">● This site</span>
+          <h3>RaulMorales3.github.io</h3>
+          <p>This portfolio: plain HTML, CSS and JavaScript, no build step, deployed on GitHub Pages.</p>
+          <a class="case-link" href="https://github.com/RaulMorales3/RaulMorales3.github.io" target="_blank" rel="noopener">Repository →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section wrap">
+      <h2 class="section__title"><span class="mono num">07</span> Education &amp; certifications</h2>
+      <div class="edu">
+        <div>
+          <h3 class="edu__h">Education</h3>
+          <div class="edu__item"><strong>Electronic Engineering (BE)</strong><span>National University of Colombia</span><span class="mono dim">2015 – 2022 · Bogotá</span></div>
+        </div>
+        <div>
+          <h3 class="edu__h">Certifications</h3>
+          <div class="edu__item"><strong>AWS Certified Cloud Practitioner</strong><span>Amazon Web Services</span><span class="mono dim">Valid Jun 2024 – Jun 2027</span></div>
+          <div class="edu__item"><strong>Data Science for All (DS4A)</strong><span>Correlation One</span><span class="mono dim">Jul – Aug 2021</span></div>
+        </div>
+        <div>
+          <h3 class="edu__h">Languages</h3>
+          <div class="edu__item"><strong>Spanish</strong><span>Native</span></div>
+          <div class="edu__item"><strong>English</strong><span>Professional working proficiency (B2+)</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section wrap contact">
+      <h2 class="section__title"><span class="mono num">08</span> Let's talk</h2>
+      <p class="contact__lead">Open to Cloud, SRE and Platform Engineering roles — remote or Bogotá.</p>
+      <div class="cta">
+        <a class="btn btn--primary" href="mailto:rafmoralesri@outlook.com">rafmoralesri@outlook.com</a>
+        <a class="btn" href="https://www.linkedin.com/in/rafmoralesri" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/RaulMorales3" target="_blank" rel="noopener">GitHub</a>
+      </div>
+      <p class="dim">If you're running a platform that needs to be more reliable, more secure or cheaper — ideally all three — I'd love to hear about it.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p>© <span id="year">2026</span> Raul Felipe Morales Riaño</p>
+      <p class="mono dim">Built with plain HTML, CSS and JavaScript · Hosted on GitHub Pages</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
